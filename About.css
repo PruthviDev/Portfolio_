@@ -1,0 +1,98 @@
+
+ /* --- Global Reset for Navigation --- */
+/* Target the main container to use Flexbox */
+.navbar {
+    /* Aligns the two <ul> groups (icon and pages) horizontally */
+    display: flex; 
+    /* Puts the "icon" (name) on the left and the "pages" on the right */
+    justify-content: space-between; 
+    /* Vertically centers items if they have different heights */
+    align-items: center; 
+    padding: 0 20px; /* Space on the left/right of the entire bar */
+    background-color: #2d3e4f; /* Dark background color (Navy/Charcoal) */
+    color: white; /* Default text color for the navbar */
+    border-radius: 10px;
+}
+
+/* --- Unstyled List Reset --- */
+/* Remove default markers and spacing from BOTH ul elements */
+.navbar ul {
+    list-style: none; /* Removes bullets/numbers */
+    padding: 0;
+    margin: 0;
+}
+
+/* --- Styling the "Icon" (Name) Section --- */
+.icon li {
+    font-size: 1.5em; /* Make the name stand out */
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* --- Styling the "Pages" (Links) Section --- */
+.pages {
+    display: flex; /* Use Flexbox to align the <li> items horizontally */
+    gap: 25px; /* Adds space between the list items */
+    
+}
+
+.pages li a {
+    /* Style the links themselves */
+    color: gold; /* Ensure link text is visible on the dark background */
+    text-decoration: none; /* Remove the default underline */
+    padding: 15px 0; /* Add vertical padding for larger click area */
+    display: block; /* Makes the padding effective across the entire area */
+    transition: color 0.3s ease; /* Smooth color transition on hover */
+}
+
+/* --- Link Hover Effects --- */
+.pages li a:hover {
+    color: #3498db; 
+}
+
+.image{
+    width: 350px;
+    height: 350px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    margin: 20px;
+    margin-top: 30px;
+    margin-left: 30px;
+    padding: 5px;
+     border-radius: 10px;
+}
+.img{
+    width: 350px;
+    height: 350px;
+    
+     border-radius: 10px;
+     border: 2px solid black;
+     
+     
+
+}
+/* .img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+     border-radius: 10px;
+     border: 2px solid black;
+
+  
+}
+ */
+
+
+.main{
+    display: flex;
+}
+
+.hello{
+    margin: 25px;
+    margin-top: 100px;
+    color:rgb(89, 48, 71);
+    text-align: center;
+    font-size: 30px ;
+
+}
+
+
+
